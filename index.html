@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Clinique Médicale Kër Santé à Dakar : consultations générales, médecine dentaire, pédiatrie et soins urgents."
+    />
+    <title>Kër Santé — Clinique médicale à Dakar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a class="brand" href="#" aria-label="Accueil Kër Santé">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40"><path d="M17 5h6v12h12v6H23v12h-6V23H5v-6h12z" /></svg>
+          </span>
+          <span>
+            <strong>Kër Santé</strong>
+            <small>Clinique médicale</small>
+          </span>
+        </a>
+
+        <nav class="nav-links" aria-label="Navigation principale">
+          <a class="active" href="#">Accueil</a>
+          <a href="#services">Nos soins</a>
+          <a href="#equipe">Notre équipe</a>
+          <a href="#contact">Contact</a>
+          <button class="account-button" id="open-account" type="button">Mon espace</button>
+        </nav>
+
+        <a class="nav-phone" href="tel:+221338600900">
+          <span aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 006.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.3 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.7 21 3 13.3 3 3.7c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.3 1.1z" /></svg>
+          </span>
+          <span><small>Urgences &amp; rendez-vous</small><strong>33 860 09 00</strong></span>
+        </a>
+
+        <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-pattern" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow"><span></span> Votre santé, notre priorité</p>
+            <h1>Des soins d’excellence<br /><em>pour toute la famille.</em></h1>
+            <p class="hero-lead">
+              Médecine générale, dentisterie et soins spécialisés réunis au cœur
+              de Dakar pour vous accompagner avec écoute et bienveillance.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#rendez-vous">
+                Prendre rendez-vous
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+              </a>
+              <a class="button button-secondary" href="#services">Découvrir nos soins</a>
+            </div>
+            <div class="trust">
+              <div class="avatars" aria-label="Patients satisfaits">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=80" alt="" />
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=80" alt="" />
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="" />
+              </div>
+              <p><strong>4,9/5</strong><span>★★★★★</span><small>Apprécié par nos patients</small></p>
+            </div>
+          </div>
+
+          <div class="hero-visual" aria-label="Médecin accueillant un patient">
+            <div class="image-frame">
+              <img
+                src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=900&q=88"
+                alt="Médecin souriante"
+              />
+            </div>
+            <div class="availability-card">
+              <span class="status-dot"></span>
+              <div><strong>Ouvert aujourd’hui</strong><small>08h00 — 20h00</small></div>
+            </div>
+            <div class="care-card">
+              <span>
+                <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.6-7-10.5A4.5 4.5 0 0112 8a4.5 4.5 0 017 2.5C19 16.4 12 21 12 21z" /></svg>
+              </span>
+              <div><strong>25 ans</strong><small>d’expertise médicale</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span></span> Nos spécialités</p>
+              <h2>Une prise en charge complète</h2>
+            </div>
+            <a href="#rendez-vous">Voir tous les soins <span>→</span></a>
+          </div>
+
+          <div class="service-grid">
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 32 32"><path d="M16 3v26M3 16h26" /><circle cx="16" cy="16" r="11" /></svg>
+              </div>
+              <h3>Médecine générale</h3>
+              <p>Consultations, prévention et suivi personnalisé pour toute la famille.</p>
+              <a href="#rendez-vous" aria-label="En savoir plus sur la médecine générale">En savoir plus <span>→</span></a>
+            </article>
+            <article class="service-card featured">
+              <div class="service-icon">
+                <svg viewBox="0 0 32 32"><path d="M10 5c-4 0-6 3-6 7 0 7 4 15 8 15 3 0 1-7 4-7s1 7 4 7c4 0 8-8 8-15 0-4-2-7-6-7-3 0-4 2-6 2s-3-2-6-2z" /></svg>
+              </div>
+              <h3>Médecine dentaire</h3>
+              <p>Soins, esthétique, orthodontie et urgences dentaires en toute sérénité.</p>
+              <a href="#rendez-vous" aria-label="En savoir plus sur la médecine dentaire">En savoir plus <span>→</span></a>
+            </article>
+            <article class="service-card">
+              <div class="service-icon">
+                <svg viewBox="0 0 32 32"><path d="M16 27c-6 0-10-4-10-9 0-4 3-7 7-7 1-4 7-6 11-3 3 2 3 7 1 10-2 5-5 9-9 9z" /><path d="M13 11c0 5 3 8 8 10" /></svg>
+              </div>
+              <h3>Pédiatrie</h3>
+              <p>Un accompagnement attentif et rassurant pour la santé de vos enfants.</p>
+              <a href="#rendez-vous" aria-label="En savoir plus sur la pédiatrie">En savoir plus <span>→</span></a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="appointment" id="rendez-vous">
+        <div class="container appointment-inner">
+          <div>
+            <p class="eyebrow light"><span></span> Rendez-vous</p>
+            <h2>Besoin d’un soin ?<br />Nous sommes là pour vous.</h2>
+          </div>
+          <button class="button button-white" id="appointment-button" type="button">
+            Prendre rendez-vous
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contact">
+      <div class="container">
+        <p>© 2026 Kër Santé — Dakar, Sénégal</p>
+        <p><a href="tel:+221338600900">33 860 09 00</a> · <a href="mailto:contact@kersante.sn">contact@kersante.sn</a></p>
+      </div>
+    </footer>
+
+    <dialog class="auth-dialog" id="auth-dialog">
+      <button class="dialog-close" type="button" data-close-auth aria-label="Fermer">×</button>
+      <div class="auth-panel">
+        <div class="auth-tabs" role="tablist" aria-label="Compte patient">
+          <button class="auth-tab active" type="button" data-auth-tab="login">Connexion</button>
+          <button class="auth-tab" type="button" data-auth-tab="register">Inscription</button>
+        </div>
+
+        <form id="login-form" class="auth-form">
+          <h2>Bonjour !</h2>
+          <p>Connectez-vous à votre espace patient.</p>
+          <label>Email<input type="email" name="email" autocomplete="email" required /></label>
+          <label>Mot de passe<input type="password" name="password" autocomplete="current-password" minlength="6" required /></label>
+          <button class="button button-primary form-submit" type="submit">Se connecter</button>
+        </form>
+
+        <form id="register-form" class="auth-form" hidden>
+          <h2>Créer mon compte</h2>
+          <p>Enregistrez-vous pour gérer vos rendez-vous.</p>
+          <label>Nom complet<input type="text" name="fullName" autocomplete="name" required /></label>
+          <label>Téléphone<input type="tel" name="phone" autocomplete="tel" placeholder="+221 77 000 00 00" required /></label>
+          <label>Email<input type="email" name="email" autocomplete="email" required /></label>
+          <label>Mot de passe<input type="password" name="password" autocomplete="new-password" minlength="6" required /></label>
+          <button class="button button-primary form-submit" type="submit">Créer mon compte</button>
+        </form>
+        <p class="form-message" id="auth-message" role="status"></p>
+      </div>
+    </dialog>
+
+    <dialog class="account-dialog" id="account-dialog">
+      <button class="dialog-close" type="button" data-close-account aria-label="Fermer">×</button>
+      <div class="account-layout">
+        <aside class="account-sidebar">
+          <p class="eyebrow"><span></span> Espace patient</p>
+          <h2 id="patient-name">Mon compte</h2>
+          <button type="button" class="account-nav active" data-account-view="appointments">Mes rendez-vous</button>
+          <button type="button" class="account-nav" data-account-view="profile">Mes informations</button>
+          <button type="button" class="logout-button" id="logout-button">Se déconnecter</button>
+        </aside>
+
+        <div class="account-content">
+          <section data-account-section="appointments">
+            <div class="account-heading">
+              <h3>Mes rendez-vous</h3>
+              <button class="button button-primary small-button" id="new-appointment" type="button">Nouveau rendez-vous</button>
+            </div>
+            <div id="appointments-list" class="appointments-list"></div>
+          </section>
+
+          <section data-account-section="profile" hidden>
+            <h3>Mes informations</h3>
+            <form id="profile-form" class="profile-form">
+              <label>Nom complet<input type="text" name="full_name" required /></label>
+              <label>Téléphone<input type="tel" name="phone" required /></label>
+              <label>Date de naissance<input type="date" name="birth_date" /></label>
+              <label class="full-field">Adresse<textarea name="address" rows="3"></textarea></label>
+              <button class="button button-primary form-submit" type="submit">Enregistrer</button>
+              <p class="form-message" id="profile-message" role="status"></p>
+            </form>
+          </section>
+        </div>
+      </div>
+    </dialog>
+
+    <dialog class="appointment-dialog" id="appointment-dialog">
+      <button class="dialog-close" type="button" data-close-appointment aria-label="Fermer">×</button>
+      <form id="appointment-form" class="appointment-form">
+        <p class="eyebrow"><span></span> Nouveau rendez-vous</p>
+        <h2>Choisir une consultation</h2>
+        <label>Type de soin
+          <select name="service" required>
+            <option value="">Sélectionnez un soin</option>
+            <option>Médecine générale</option>
+            <option>Médecine dentaire</option>
+            <option>Pédiatrie</option>
+          </select>
+        </label>
+        <label>Date et heure<input type="datetime-local" name="appointment_date" required /></label>
+        <label>Informations utiles<textarea name="notes" rows="3" placeholder="Ex. motif de consultation"></textarea></label>
+        <button class="button button-primary form-submit" type="submit">Demander le rendez-vous</button>
+        <p class="form-message" id="appointment-message" role="status"></p>
+      </form>
+    </dialog>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+    <script src="supabase-config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
